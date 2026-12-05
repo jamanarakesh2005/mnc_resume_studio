@@ -97,9 +97,10 @@ Open http://localhost:3000.
    Render uses `backend` as the service root and exposes `/health` as its health
    check. Add `GEMINI_API_KEY` in Render's environment settings; never commit
    `backend/.env` or put the key in frontend settings.
-2. Deploy the frontend on Vercel with `frontend` as the project root. Add
-   `NEXT_PUBLIC_API_BASE_URL` with the deployed Render service URL (no trailing
-   slash), then redeploy the frontend.
+2. Deploy the frontend on Vercel with `frontend` as the project root. The
+   production build uses `frontend/.env.production` for
+   `NEXT_PUBLIC_API_BASE_URL`; if setting it in Vercel instead, use the deployed
+   Render service URL with no trailing slash, then redeploy the frontend.
 3. In Render, set `CORS_ORIGINS` to the exact Vercel site origin, optionally
    followed by `http://localhost:3000,http://127.0.0.1:3000` for local
    development. For example, use `https://your-site.vercel.app`, not a path.
