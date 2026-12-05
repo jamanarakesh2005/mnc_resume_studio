@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pymupdf
+python-dotenv
+google-genai>=1.0.0
+reportlab>=4.2,<5

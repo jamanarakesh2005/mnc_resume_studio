@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#f5f7fb;--ink:#172033;--muted:#748096;--line:#e4e9f1;--blue:#465de5;--blue-soft:#eef0ff;--green:#19875c;--green-soft:#eaf7f0;--amber:#aa6b11;--amber-soft:#fff5e4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}.shell{max-width:1220px;margin:0 auto;padding:0 32px 30px}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:Manrope,sans-serif;font-weight:700;letter-spacing:-.3px}.brand b{font-weight:800}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#465de5;color:#fff;font-weight:800}.top-label{font-size:10px;font-weight:700;letter-spacing:1.4px;color:#8a94a7}.hero{padding:52px 0 34px;max-width:760px}.eyebrow,.result-kicker{color:#4a5fe0;font-size:10px;font-weight:800;letter-spacing:1.35px}.pulse{display:inline-block;width:7px;height:7px;border-radius:100%;background:#28a875;margin-right:8px}.hero h1{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(34px,5vw,53px);line-height:1.12;letter-spacing:-2.1px;margin:17px 0 14px}.hero h1 span{color:#4b5fe1}.hero-copy{font-size:15px;line-height:1.7;color:#68758b;max-width:650px}.hero-pills{display:flex;gap:17px;flex-wrap:wrap;margin-top:22px;color:#647187;font-size:11px;font-weight:600}.workspace{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(285px,.75fr);gap:22px;align-items:start}.form-column{display:grid;gap:17px}.panel,.result-panel,.side-tip{background:var(--white);border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 28px rgba(24,39,75,.035)}.panel{padding:25px}.section-heading{display:flex;gap:13px;align-items:flex-start;margin-bottom:22px}.step{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;background:var(--blue-soft);color:var(--blue);border-radius:10px;font-size:11px;font-weight:800}.section-heading h2,.result-panel h2{font-family:Manrope,sans-serif;font-size:18px;letter-spacing:-.4px;margin:0 0 4px}.section-heading p{margin:0;color:var(--muted);font-size:12px}.field-label{display:block;font-size:11px;font-weight:700;margin:15px 0 7px;color:#39445a}.muted{font-size:10px;color:#909aad;font-weight:400;margin-left:4px}input,select,textarea{width:100%;border:1px solid #dfe5ee;border-radius:9px;background:#fff;color:var(--ink);padding:11px 12px;font:12px 'DM Sans',sans-serif;outline:none;transition:.18s}input:focus,select:focus,textarea:focus{border-color:#7180ed;box-shadow:0 0 0 3px #465de518}textarea{resize:vertical;line-height:1.55}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:13px}.skill-grid{display:flex;gap:7px;flex-wrap:wrap}.skill-chip{border:1px solid #e0e5ef;border-radius:20px;background:#fff;color:#657087;padding:7px 10px;font:10px 'DM Sans',sans-serif;cursor:pointer}.skill-chip.selected{background:var(--blue-soft);border-color:#cbd1ff;color:#4055d2;font-weight:700}.notice{margin-top:16px;padding:12px 13px;border-radius:9px;background:#f4f6ff;color:#69738c;font-size:11px;line-height:1.55}.notice strong{color:#4458d1}.jd-input{min-height:180px}.primary-button{width:100%;border:0;border-radius:10px;background:#465de5;color:#fff;padding:13px 16px;margin-top:16px;font:700 12px 'DM Sans',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 6px 14px #465de52b}.primary-button:hover{background:#354bd1}.primary-button:disabled{opacity:.65;cursor:wait}.primary-button span{font-size:17px}.privacy-note{font-size:10px;color:#8993a5;line-height:1.5;margin:10px 0 0}.error-message{font-size:11px;color:#bd3636;margin:10px 0 0}.result-column{position:sticky;top:18px;display:grid;gap:13px}.result-panel{padding:23px;min-height:330px}.result-panel h2{margin-top:9px}.empty-state{text-align:center;padding:35px 8px 10px}.empty-icon{width:48px;height:48px;display:grid;place-items:center;margin:0 auto 14px;border-radius:15px;background:#f0f2ff;color:#6575e8;font-size:25px}.empty-state p{font-size:12px;color:#828da1;max-width:220px;line-height:1.6;margin:0 auto 22px}.empty-lines{display:grid;gap:8px;max-width:190px;margin:0 auto}.empty-lines i{height:7px;border-radius:10px;background:#eef1f6}.empty-lines i:nth-child(2){width:78%;margin:auto}.empty-lines i:nth-child(3){width:55%;margin:auto}.score-block{display:flex;align-items:center;gap:15px;padding:18px 0;border-bottom:1px solid var(--line)}.score-number{font-family:Manrope,sans-serif;font-size:39px;font-weight:800;letter-spacing:-2px;color:#465de5;white-space:nowrap}.score-number small{font-size:13px;color:#9aa3b3;letter-spacing:0}.score-block b{font-size:11px}.score-block p{font-size:10px;color:#8993a4;line-height:1.5;margin:4px 0 0}.result-group{padding:16px 0;border-bottom:1px solid var(--line)}.result-group h3{font-size:11px;margin:0 0 10px;display:flex;justify-content:space-between}.count{font-size:10px;padding:2px 7px;border-radius:10px}.good{color:var(--green);background:var(--green-soft)}.warn{color:var(--amber);background:var(--amber-soft)}.result-tags{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:10px;padding:5px 8px;border-radius:7px}.good-tag{background:var(--green-soft);color:var(--green)}.warn-tag{background:var(--amber-soft);color:var(--amber)}.suggestions{margin:0;padding-left:17px;color:#677389;font-size:10px;line-height:1.7}.result-disclaimer{font-size:9px;line-height:1.6;color:#929bad;margin:13px 0 0}.side-tip{padding:15px;display:flex;gap:11px}.tip-icon{width:28px;height:28px;flex:0 0 28px;border-radius:9px;background:#fff5e5;color:#c18a35;display:grid;place-items:center}.side-tip b{font-size:11px}.side-tip p{font-size:10px;line-height:1.6;color:#7e899c;margin:4px 0 0}footer{text-align:center;color:#9aa3b2;font-size:10px;padding:27px 0 0}footer span{padding:0 5px}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.result-column{position:static;grid-row:1}.hero{padding-top:38px}.shell{padding-left:18px;padding-right:18px}}
+@media(max-width:520px){.top-label{display:none}.panel{padding:18px}.two-col{grid-template-columns:1fr;gap:0}.hero h1{letter-spacing:-1.4px}.hero-pills{gap:9px;flex-direction:column}.desktop-break{display:none}}
+
+/* Milestone 2: PDF upload and extraction review */
+.upload-box{display:flex;align-items:center;gap:13px;padding:17px;border:1px dashed #cbd3e2;border-radius:12px;background:#fafbff}.upload-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:11px;background:#eef0ff;color:#465de5;font-size:24px;font-weight:700;flex:0 0 39px}.upload-copy{display:grid;gap:4px;flex:1;min-width:0}.upload-copy strong{font-size:12px}.upload-copy span{font-size:10px;color:#8490a4;line-height:1.45}.upload-box input[type=file]{display:none}.upload-button{border-radius:8px;background:#465de5;color:white;padding:10px 13px;font-size:10px;font-weight:700;cursor:pointer;white-space:nowrap}.upload-button.disabled{opacity:.55;pointer-events:none}.success-message{font-size:11px;color:#19875c;background:#eaf7f0;padding:10px 12px;border-radius:8px;line-height:1.5}.parsed-review{margin-top:17px;padding:16px;border:1px solid #e3e7f1;border-radius:12px;background:#fcfcff}.parsed-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.parsed-heading>div{display:grid;gap:4px}.parsed-heading strong{font-size:12px}.parsed-heading span:not(.review-badge){font-size:10px;color:#8791a4;overflow-wrap:anywhere}.review-badge{font-size:8px;font-weight:800;letter-spacing:.6px;color:#9b6818;background:#fff3d9;border-radius:6px;padding:5px 7px;white-space:nowrap}.review-help{font-size:10px;line-height:1.55;color:#778398;margin:10px 0}.parsed-review .field-label{margin-top:12px}.parsed-review input,.parsed-review textarea{background:#fff}.parsed-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.apply-button{width:auto;margin-top:15px;padding:11px 14px}.applied-label{font-size:10px;color:#19875c;font-weight:700}.parser-warnings{padding-left:16px;margin:13px 0 0;color:#8a744f;font-size:9px;line-height:1.6}.storage-note{font-size:9px;color:#8993a5;line-height:1.5;margin:8px 0 0}
+@media(max-width:520px){.upload-box{align-items:flex-start;flex-wrap:wrap}.upload-copy{flex-basis:calc(100% - 55px)}.upload-button{margin-left:52px}.parsed-heading{flex-direction:column}}
+
+/* Milestone 3: Gemini AI status and structured analysis */
+.ai-status-banner{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;border:1px solid var(--line);border-radius:12px;margin:0 0 20px;background:#fff}
+.ai-status-banner strong{display:block;font-size:11px;margin-bottom:3px}
+.ai-status-banner p{margin:0;color:#748096;font-size:10px;line-height:1.5}
+.ai-status-banner code{display:inline-block;margin-top:6px;padding:4px 7px;border-radius:6px;background:#f1f3f8;color:#59647a;font-size:10px}
+.ai-status-dot{width:9px;height:9px;flex:0 0 9px;margin-top:3px;border-radius:50%;background:#d59a35}
+.ai-status-banner.is-ready{border-color:#cce9da;background:#f8fdf9}
+.ai-status-banner.is-ready .ai-status-dot{background:#19875c;box-shadow:0 0 0 4px #19875c17}
+.engine-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.engine-badge{font-size:8px;font-weight:800;letter-spacing:.7px;border-radius:6px;padding:5px 7px}
+.engine-ai{background:#eef0ff;color:#465de5}
+.engine-local{background:#fff5e4;color:#98600e}
+.model-label{font-size:9px;color:#8993a5}
+.ai-message{font-size:10px;line-height:1.55;color:#65738a;background:#f7f8fc;border-radius:8px;padding:9px 10px;margin:10px 0 0}
+.result-copy{font-size:10px;line-height:1.65;color:#68758b;margin:0}
+.subheading{display:block;font-size:9px;color:#78849a;margin:4px 0 7px}
+.keyword-tag{background:#eef0ff;color:#485bd0}
+.detail-list{display:grid;gap:10px}
+.detail-item{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.detail-item>div{min-width:0;flex:1}
+.detail-item strong,.project-draft>strong{font-size:10px;color:#374258}
+.detail-item p{font-size:10px;line-height:1.55;color:#748096;margin:4px 0 0}
+.eligibility-badge{flex:0 0 auto;font-size:8px;font-weight:800;text-transform:uppercase;padding:4px 6px;border-radius:5px}
+.status-met{color:#19875c;background:#eaf7f0}
+.status-not_met{color:#b33b3b;background:#fff0f0}
+.status-unknown{color:#8b691f;background:#fff5e4}
+.draft-box{white-space:pre-wrap;font-size:10px;line-height:1.65;color:#44506a;background:#f7f8fc;border:1px solid #e8ebf3;padding:11px;border-radius:8px;margin-top:7px}
+.evidence-note{font-size:9px;line-height:1.5;color:#8993a5;margin:6px 0 0;overflow-wrap:anywhere}
+.review-required{display:inline-block;margin-top:6px;font-size:8px;font-weight:700;color:#966617;background:#fff5e4;border-radius:5px;padding:4px 6px}
+.project-draft{padding:10px 0;border-top:1px solid var(--line)}
+.project-draft:first-of-type{border-top:0}
+.suggestion-item{padding:9px 0;border-bottom:1px solid #f0f2f6}
+@media(max-width:520px){.ai-status-banner{padding:12px}.detail-item{flex-direction:column}.eligibility-badge{align-self:flex-start}}
+
+/* Milestone 4: ATS resume preview and exports */
+.resume-generator{margin-top:22px}
+.generator-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 15px;border:1px solid #e6eaf3;background:#fafbff;border-radius:11px}
+.generator-intro>div{display:grid;gap:5px;min-width:0}
+.generator-intro strong{font-size:12px;color:#33405a}
+.generator-intro span{font-size:10px;line-height:1.55;color:#8490a4}
+.generate-resume-button{width:auto;min-width:190px;margin:0;white-space:nowrap}
+.resume-output{margin-top:20px}
+.resume-output-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:13px}
+.resume-output-heading>div:first-child{display:grid;gap:4px}
+.resume-output-heading strong{font-size:12px}
+.resume-output-heading span{font-size:10px;color:#8490a4;line-height:1.5}
+.export-actions{display:flex;gap:8px;flex-wrap:wrap}
+.secondary-button{border:1px solid #dce2ee;border-radius:8px;background:#fff;color:#4655a9;padding:9px 11px;font:700 10px 'DM Sans',sans-serif;cursor:pointer}
+.secondary-button:hover{background:#f4f6ff;border-color:#cbd2f7}
+.secondary-button:disabled{opacity:.55;cursor:wait}
+.resume-paper{max-width:820px;min-height:950px;margin:17px auto 0;padding:52px 58px;background:#fff;border:1px solid #e4e8f0;border-radius:4px;box-shadow:0 12px 35px rgba(24,39,75,.08);color:#1c2637;font-family:Arial,Helvetica,sans-serif}
+.resume-paper-header{text-align:center;padding-bottom:10px;border-bottom:1px solid #566176;margin-bottom:13px}
+.resume-paper-header h1{font-size:25px;letter-spacing:.2px;margin:0 0 6px;font-weight:700}
+.resume-paper-header p{margin:3px 0;font-size:10px;line-height:1.45;color:#344056;overflow-wrap:anywhere}
+.resume-paper-header a{color:#344fc4;text-decoration:underline}
+.resume-paper-section{margin:11px 0 0}
+.resume-paper-section h2{font-size:12px;text-transform:uppercase;letter-spacing:.35px;margin:0 0 5px;padding-bottom:3px;border-bottom:1px solid #9aa4b4;color:#1c2637}
+.resume-paper-section p,.resume-paper-section li{font-size:10.5px;line-height:1.5;margin:0;color:#283447;overflow-wrap:anywhere}
+.resume-paper-section ul{margin:0;padding-left:17px;display:grid;gap:3px}
+.resume-export-note{font-size:10px;line-height:1.6;color:#8893a6;margin:12px 0 0}
+@media(max-width:700px){.generator-intro,.resume-output-heading{align-items:stretch;flex-direction:column}.generate-resume-button{width:100%}.resume-paper{min-height:0;padding:28px 24px}.export-actions{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.export-actions{grid-template-columns:1fr}.resume-paper-header h1{font-size:20px}}
+.ai-resume-draft,.ai-project-drafts{margin-top:12px;padding:13px;border:1px solid #e5e9f3;border-radius:10px;background:#fafbff}
+.ai-resume-draft{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.ai-resume-draft>div{min-width:0;flex:1}
+.ai-resume-draft strong,.ai-project-drafts>strong{font-size:11px;color:#39445a}
+.ai-resume-draft p,.ai-project-drafts>p{font-size:10px;line-height:1.55;color:#65738a;margin:6px 0}
+.ai-resume-draft small,.ai-project-draft small{display:block;font-size:9px;line-height:1.5;color:#8993a5;margin-top:5px}
+.ai-project-draft{padding:10px 0;border-top:1px solid #e8ebf2}
+.ai-project-draft>b{font-size:10px}
+.ai-project-draft ul{padding-left:18px;margin:5px 0;color:#65738a;font-size:10px;line-height:1.55}
+.ai-project-draft .secondary-button{margin-top:8px}
+@media(max-width:620px){.ai-resume-draft{align-items:stretch;flex-direction:column}}
+
+/* Structured resume layout: the preview mirrors the PDF and Overleaf exports. */
+.resume-paper{box-sizing:border-box;width:min(100%,794px);min-height:1123px;margin:17px auto 0;padding:46px 48px;background:#fff;border:1px solid #e4e8f0;border-radius:3px;box-shadow:0 12px 35px rgba(24,39,75,.08);color:#1c2637;font-family:Arial,Helvetica,sans-serif}
+.resume-paper-header{padding-bottom:8px;margin-bottom:9px;border-bottom:1px solid #566176}
+.resume-paper-header h1{font-size:23px;letter-spacing:.15px;margin:0 0 4px;font-weight:700}
+.resume-paper-header p{margin:2px 0;font-size:9px;line-height:1.4;color:#344056}
+.resume-paper-section{margin:8px 0 0;break-inside:avoid}
+.resume-paper-section h2{font-size:10px;text-transform:uppercase;letter-spacing:.35px;margin:0 0 4px;padding-bottom:2px;border-bottom:1px solid #9aa4b4;color:#1c2637}
+.resume-paper-section p,.resume-paper-section li{font-size:9px;line-height:1.35;margin:0;color:#283447;overflow-wrap:anywhere}
+.resume-paper-section ul{margin:2px 0 3px;padding-left:16px;display:grid;gap:1px}
+.resume-skill-groups{display:grid;gap:2px}
+.resume-skill-groups p{line-height:1.35}
+.resume-skill-groups strong{font-weight:700}
+.resume-education-list,.resume-project-list,.resume-experience-list{display:grid;gap:4px}
+.resume-education-entry{display:grid;gap:1px}
+.resume-entry-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.resume-entry-heading strong{font-weight:700}
+.resume-entry-heading span{white-space:nowrap;font-size:8.5px;color:#4f5a6b}
+.resume-project-entry,.resume-experience-entry{display:grid;gap:1px;break-inside:avoid}
+.resume-project-title{font-size:9.2px;line-height:1.3;color:#1d2939}
+.resume-tech-stack{font-size:8.2px!important;font-style:italic;color:#586579!important}
+.resume-project-entry ul,.resume-experience-entry ul{margin-top:1px}
+.resume-export-note{font-size:10px;line-height:1.6;color:#8893a6;margin:12px 0 0}
+@media(max-width:700px){.resume-paper{min-height:0;padding:28px 24px}.resume-entry-heading{align-items:flex-start;flex-direction:column;gap:1px}.resume-entry-heading span{white-space:normal}}
+@media print{.resume-paper{box-shadow:none;border:0;margin:0;min-height:0;width:100%;padding:0}.resume-paper-section{break-inside:avoid}}
