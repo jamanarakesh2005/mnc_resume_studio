@@ -13,6 +13,6 @@ services:
       - key: GEMINI_MODEL
         value: gemini-3.8-flash
       - key: CORS_ORIGINS
-        value: http://localhost:3000,http://127.0.0.1:3000
+        value: https://mnc-resume-studio-e4vy.vercel.app,http://localhost:3000,http://127.0.0.1:3000
       - key: GEMINI_API_KEY
         sync: false
