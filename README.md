@@ -1,10 +1,10 @@
 # MNC Resume Studio
 
-**Current milestone: ATS resume generation, structured layout and export (Milestone 4.1)**
+**Current milestone: ATS resume generation, structured layout and export 
 
 An AI-assisted placement resume workspace for Indian college students and freshers targeting TCS, Wipro, Infosys, Cognizant, Accenture, Capgemini, HCLTech and other employers.
 
-## Milestones 1–3 – Profile, PDF parsing and Gemini analysis
+## Profile, PDF parsing and Gemini analysis
 
 ### Implemented
 
