@@ -2,6 +2,11 @@
 
 import { ChangeEvent, FormEvent, useEffect, useMemo, useState } from "react";
 
+const configuredApiBaseUrl = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://127.0.0.1:8000";
+const API_BASE_URL = configuredApiBaseUrl.startsWith("http")
+  ? configuredApiBaseUrl
+  : `https://${configuredApiBaseUrl}`;
+
 type EligibilityCheck = {
   criterion: string;
   status: "met" | "not_met" | "unknown";
@@ -190,7 +195,7 @@ export default function Home() {
 
   useEffect(() => {
     let active = true;
-    fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"}/api/ai/status`)
+    fetch(`${API_BASE_URL}/api/ai/status`)
       .then(async (response) => {
         if (!response.ok) throw new Error("Could not read AI configuration status.");
         return response.json() as Promise<AIStatus>;
@@ -243,7 +248,7 @@ export default function Home() {
     try {
       const formData = new FormData();
       formData.append("file", file);
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"}/api/resume/parse`, {
+      const response = await fetch(`${API_BASE_URL}/api/resume/parse`, {
         method: "POST",
         body: formData,
       });
@@ -289,7 +294,7 @@ export default function Home() {
     }
     setLoading(true);
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"}/api/analyze`, {
+      const response = await fetch(`${API_BASE_URL}/api/analyze`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -338,7 +343,7 @@ export default function Home() {
     }
     setGeneratingResume(true);
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"}/api/resume/generate`, {
+      const response = await fetch(`${API_BASE_URL}/api/resume/generate`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -367,7 +372,7 @@ export default function Home() {
     setResumeMessage("");
     setExportingResume(format);
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"}/api/resume/export/${format}`, {
+      const response = await fetch(`${API_BASE_URL}/api/resume/export/${format}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ resume: generatedResume }),

@@ -300,6 +300,16 @@ def health() -> dict[str, str]:
     return {"status": "ok", "service": "MNC Resume Studio API"}
 
 
+@app.get("/")
+def root() -> dict[str, str]:
+    return {
+        "status": "ok",
+        "service": "MNC Resume Studio API",
+        "docs": "/docs",
+        "health": "/health",
+    }
+
+
 @app.post("/api/resume/parse")
 async def parse_resume(file: UploadFile = File(...)) -> dict[str, Any]:
     """Extract reviewable profile fields from a text-based PDF, without saving the file."""

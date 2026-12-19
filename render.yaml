@@ -13,6 +13,20 @@ services:
       - key: GEMINI_MODEL
         value: gemini-3.5-flash-lite
       - key: CORS_ORIGINS
-        value: https://mnc-resume-studio-e4vy.vercel.app,http://localhost:3000,http://127.0.0.1:3000
+        value: https://mnc-resume-studio-e4vy.vercel.app,https://mnc-resume-studio-web.onrender.com,http://localhost:3000,http://127.0.0.1:3000
       - key: GEMINI_API_KEY
         sync: false
+
+  - type: web
+    name: mnc-resume-studio-web
+    runtime: node
+    plan: free
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NEXT_PUBLIC_API_BASE_URL
+        fromService:
+          type: web
+          name: mnc-resume-studio-api
+          property: host
